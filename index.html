@@ -88,6 +88,27 @@
             background-color: #e9ecef;
             color: #000;
         }
+
+        /* Nút Tạo Đơn Hàng */
+        .btn-order {
+            background-color: #0d6efd;
+            color: white;
+            font-weight: 600;
+            font-size: 16px;
+            padding: 12px;
+            border-radius: 8px;
+            width: 100%;
+            border: none;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            transition: background-color 0.2s;
+        }
+
+        .btn-order:hover {
+            background-color: #0b5ed7;
+            color: white;
+        }
     </style>
 </head>
 <body>
@@ -104,42 +125,17 @@
                 <select class="form-select select2-service" style="width: 100%;">
                     <option value="" selected disabled>Tìm và chọn dịch vụ cần thuê...</option>
                     <option value="1">500 XU - 163,000 đ</option>
-                    <option value="1">100 XU - 32,000 đ</option>
                 </select>
             </div>
         </div>
     </div>
 
-    <!-- Bước 2: Thông tin tài khoản -->
-    <div class="card card-custom">
-        <div class="section-title">
-            <span class="step-number">2</span> Thông Tin Tài Khoản
-        </div>
-        <div class="card-body">
-            <div class="mb-3">
-                <label class="form-label text-secondary small fw-bold">Tài Khoản</label>
-                <div class="input-group">
-                    <span class="input-group-text bg-light"><i class="fa-regular fa-user"></i></span>
-                    <input type="text" class="form-control" placeholder="Nhập tài khoản cần cày">
-                </div>
-            </div>
-            
-            <div class="mb-3">
-                <label class="form-label text-secondary small fw-bold">Mật Khẩu</label>
-                <div class="input-group">
-                    <span class="input-group-text bg-light"><i class="fa-solid fa-lock"></i></span>
-                    <input type="password" class="form-control" placeholder="Nhập mật khẩu của tài khoản đó">
-                </div>
-            </div>
-
-            <div class="mb-3">
-                <label class="form-label text-secondary small fw-bold">Cookie / 2FA</label>
-                <input type="text" class="form-control" placeholder="Có thể nhập chuỗi 2FA, link ga...">
-                <div class="form-text text-muted small mt-1">
-                    <i class="fa-regular fa-circle-question"></i> Dữ liệu này không bắt buộc, có thể bỏ trống
-                </div>
-            </div>
-        </div>
+    <!-- Nút Tạo Đơn Hàng có gắn liên kết -->
+    <div class="mt-3">
+        <!-- Thay liên kết href="https://your-link.com" bằng đường link của bạn -->
+        <a href="https://zalo.me/0392192506" class="btn-order" id="btnCreateOrder">
+            <i class="fa-solid fa-cart-shopping me-2"></i> TẠO ĐƠN HÀNG
+        </a>
     </div>
 
 </div>
